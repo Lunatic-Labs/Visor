@@ -1,8 +1,8 @@
 # Commit Stats
 
 **Repository:** Visor  
-**Updated:** Tuesday, December 1, 2026 at 6:27 AM CST  
-**As of commit:** `263139b` on `main`
+**Updated:** Thursday, December 3, 2026 at 6:05 AM CST  
+**As of commit:** `287ed24` on `main`
 
 Contributions by each student. Instructor-provided base code is excluded,
 and work done by AI coding agents (such as Copilot's coding agent) is credited
@@ -10,14 +10,12 @@ to the student who requested it.
 
 ## Students
 
-| Student | Email | Commits | Spec lines | Code lines | Lines added (all history) |
-|---|---|--:|--:|--:|--:|
-| Firas Adas | fhadas@mail.lipscomb.edu | 16 | 38 (5.8%) | 3,698 (63.1%) | 4,173 (57.5%) |
-| Austin Patton | 156828970+Generalpatton95@users.noreply.github.com | 10 | 375 (57.1%) | 1,446 (24.7%) | 2,115 (29.1%) |
-| Claude | noreply@anthropic.com | 7 | 244 (37.1%) | 716 (12.2%) | 971 (13.4%) |
-| **Total** | | **33** | **657** | **5,860** | **7,259** |
-
-_Pull request stats unavailable: GitHub lookup failed (Get "https://api.github.com/repos/Lunatic-Labs/Visor/pulls/1/reviews?per_page=100": read tcp 192.168.1.157:62162->140.82.114.6:443: read: connection reset by peer)._
+| Student | Email | Commits | Spec lines | Code lines | Lines added (all history) | PRs opened | PRs merged | PRs reviewed |
+|---|---|--:|--:|--:|--:|--:|--:|--:|
+| Firas Adas | fhadas@mail.lipscomb.edu | 16 | 38 (5.8%) | 3,698 (63.1%) | 4,173 (57.5%) | 6 | 4 | 0 |
+| Austin Patton | 156828970+Generalpatton95@users.noreply.github.com | 10 | 375 (57.1%) | 1,446 (24.7%) | 2,115 (29.1%) | 11 | 10 | 3 |
+| Claude | noreply@anthropic.com | 7 | 244 (37.1%) | 716 (12.2%) | 971 (13.4%) | 0 | 0 | 0 |
+| **Total** | | **33** | **657** | **5,860** | **7,259** | **17** | **14** | **3** |
 
 ## Features
 
